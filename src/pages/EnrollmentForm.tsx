@@ -22,10 +22,13 @@ const egyptGovernorates = [
 ];
 
 const courses = [
-  { id: 1, title: "أساسيات البرمجة مع Python" },
-  { id: 2, title: "تطوير المواقع بـ React" },
-  { id: 3, title: "تصميم واجهات المستخدم UI/UX" },
-  { id: 4, title: "الذكاء الاصطناعي والتعلم الآلي" }
+  { id: 1, title: "Python Programming Fundamentals" },
+  { id: 2, title: "Frontend Development with React" },
+  { id: 3, title: "UI/UX Design Masterclass" },
+  { id: 4, title: "Artificial Intelligence & Machine Learning" },
+  { id: 5, title: "Embedded Systems Programming" },
+  { id: 6, title: "C++ Programming Complete Course" },
+  { id: 7, title: "Modern Frontend Development" }
 ];
 
 const formSchema = z.object({

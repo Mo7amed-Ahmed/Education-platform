@@ -22,56 +22,89 @@ interface Course {
 const mockCourses: Course[] = [
   {
     id: 1,
-    title: "أساسيات البرمجة مع Python",
-    description: "تعلم البرمجة من الصفر باستخدام لغة Python",
-    instructor: "أحمد محمد",
-    duration: "8 أسابيع",
+    title: "Python Programming Fundamentals",
+    description: "Learn programming from scratch using Python language",
+    instructor: "Ahmed Mohamed",
+    duration: "8 weeks",
     students: 1234,
     rating: 4.8,
-    level: "مبتدئ",
-    price: "599 جنيه"
+    level: "Beginner",
+    price: "$99"
   },
   {
     id: 2,
-    title: "تطوير المواقع بـ React",
-    description: "احترف تطوير واجهات المستخدم الحديثة",
-    instructor: "سارة أحمد",
-    duration: "10 أسابيع",
+    title: "Frontend Development with React",
+    description: "Master modern user interface development",
+    instructor: "Sarah Ahmed",
+    duration: "10 weeks",
     students: 987,
     rating: 4.9,
-    level: "متوسط",
-    price: "799 جنيه"
+    level: "Intermediate",
+    price: "$149"
   },
   {
     id: 3,
-    title: "تصميم واجهات المستخدم UI/UX",
-    description: "تعلم تصميم تجربة مستخدم احترافية",
-    instructor: "محمد علي",
-    duration: "6 أسابيع",
+    title: "UI/UX Design Masterclass",
+    description: "Learn professional user experience design",
+    instructor: "Mohamed Ali",
+    duration: "6 weeks",
     students: 756,
     rating: 4.7,
-    level: "مبتدئ",
-    price: "499 جنيه"
+    level: "Beginner",
+    price: "$79"
   },
   {
     id: 4,
-    title: "الذكاء الاصطناعي والتعلم الآلي",
-    description: "استكشف عالم الذكاء الاصطناعي",
-    instructor: "ليلى حسن",
-    duration: "12 أسبوع",
+    title: "Artificial Intelligence & Machine Learning",
+    description: "Explore the world of artificial intelligence",
+    instructor: "Layla Hassan",
+    duration: "12 weeks",
     students: 543,
     rating: 4.9,
-    level: "متقدم",
-    price: "999 جنيه"
+    level: "Advanced",
+    price: "$199"
   },
+  {
+    id: 5,
+    title: "Embedded Systems Programming",
+    description: "Master microcontroller programming and IoT development",
+    instructor: "Omar Khaled",
+    duration: "14 weeks",
+    students: 432,
+    rating: 4.8,
+    level: "Advanced",
+    price: "$179"
+  },
+  {
+    id: 6,
+    title: "C++ Programming Complete Course",
+    description: "Comprehensive C++ programming from basics to advanced",
+    instructor: "Fatima Ali",
+    duration: "16 weeks",
+    students: 678,
+    rating: 4.9,
+    level: "Intermediate",
+    price: "$129"
+  },
+  {
+    id: 7,
+    title: "Modern Frontend Development",
+    description: "Learn HTML5, CSS3, JavaScript, and modern frameworks",
+    instructor: "Hassan Ibrahim",
+    duration: "12 weeks",
+    students: 892,
+    rating: 4.8,
+    level: "Beginner",
+    price: "$119"
+  }
 ];
 
 const Courses = () => {
   const navigate = useNavigate();
-  const [selectedLevel, setSelectedLevel] = useState<string>("الكل");
-  const levels = ["الكل", "مبتدئ", "متوسط", "متقدم"];
+  const [selectedLevel, setSelectedLevel] = useState<string>("All");
+  const levels = ["All", "Beginner", "Intermediate", "Advanced"];
 
-  const filteredCourses = selectedLevel === "الكل" 
+  const filteredCourses = selectedLevel === "All" 
     ? mockCourses 
     : mockCourses.filter(course => course.level === selectedLevel);
 
@@ -82,10 +115,10 @@ const Courses = () => {
       <main className="container mx-auto px-4 py-12">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            استكشف الكورسات
+            Explore Our Courses
           </h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            اختر من مجموعة واسعة من الكورسات التعليمية المصممة خصيصاً لك
+            Choose from a wide range of educational courses designed specifically for you
           </p>
         </div>
 
@@ -129,7 +162,7 @@ const Courses = () => {
               <CardContent className="space-y-3">
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Users className="h-4 w-4" />
-                  <span>{course.students} طالب</span>
+                  <span>{course.students} students</span>
                 </div>
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Clock className="h-4 w-4" />
@@ -153,7 +186,7 @@ const Courses = () => {
                   onClick={() => navigate(`/enrollment?courseId=${course.id}`)}
                 >
                   <BookOpen className="h-4 w-4" />
-                  اشترك الآن
+                  Enroll Now
                 </Button>
               </CardFooter>
             </Card>

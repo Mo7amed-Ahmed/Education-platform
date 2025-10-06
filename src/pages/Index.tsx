@@ -8,23 +8,23 @@ import heroImage from "@/assets/hero-education.jpg";
 const features = [
   {
     icon: BookOpen,
-    title: "كورسات متنوعة",
-    description: "مجموعة واسعة من الكورسات في مختلف المجالات"
+    title: "Diverse Courses",
+    description: "Wide range of courses across different fields"
   },
   {
     icon: Users,
-    title: "مدربون محترفون",
-    description: "تعلم من خبراء في مجالاتهم"
+    title: "Professional Instructors",
+    description: "Learn from experts in their fields"
   },
   {
     icon: Award,
-    title: "شهادات معتمدة",
-    description: "احصل على شهادات معترف بها"
+    title: "Certified Credentials",
+    description: "Get recognized certificates"
   },
   {
     icon: TrendingUp,
-    title: "تعلم بالسرعة المناسبة",
-    description: "تعلم في الوقت والمكان الذي يناسبك"
+    title: "Learn at Your Pace",
+    description: "Study at the time and place that suits you"
   }
 ];
 
@@ -42,13 +42,13 @@ const Index = () => {
             <div className="space-y-8">
               <div className="space-y-4">
                 <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-                  ابدأ رحلتك التعليمية
+                  Start Your Learning Journey
                   <span className="block bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                    مع أفضل المدربين
+                    With Expert Instructors
                   </span>
                 </h1>
                 <p className="text-lg md:text-xl text-muted-foreground max-w-lg">
-                  انضم إلى آلاف الطلاب واحصل على المهارات التي تحتاجها لتحقيق أهدافك المهنية
+                  Join thousands of students and gain the skills you need to achieve your professional goals
                 </p>
               </div>
               
@@ -59,7 +59,7 @@ const Index = () => {
                   onClick={() => navigate("/courses")}
                   className="text-lg"
                 >
-                  استكشف الكورسات
+                  Explore Courses
                   <ArrowRight className="h-5 w-5" />
                 </Button>
                 <Button 
@@ -68,7 +68,7 @@ const Index = () => {
                   onClick={() => navigate("/auth")}
                   className="text-lg"
                 >
-                  ابدأ مجاناً
+                  Start Free
                 </Button>
               </div>
 
@@ -77,19 +77,19 @@ const Index = () => {
                   <p className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                     10K+
                   </p>
-                  <p className="text-sm text-muted-foreground">طالب نشط</p>
+                  <p className="text-sm text-muted-foreground">Active Students</p>
                 </div>
                 <div>
                   <p className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                     50+
                   </p>
-                  <p className="text-sm text-muted-foreground">كورس متاح</p>
+                  <p className="text-sm text-muted-foreground">Available Courses</p>
                 </div>
                 <div>
                   <p className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                     95%
                   </p>
-                  <p className="text-sm text-muted-foreground">نسبة الرضا</p>
+                  <p className="text-sm text-muted-foreground">Satisfaction Rate</p>
                 </div>
               </div>
             </div>
@@ -98,7 +98,7 @@ const Index = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-accent/20 rounded-3xl blur-3xl"></div>
               <img 
                 src={heroImage} 
-                alt="التعليم الإلكتروني" 
+                alt="E-Learning" 
                 className="relative rounded-3xl shadow-2xl w-full h-auto"
               />
             </div>
@@ -111,13 +111,13 @@ const Index = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              لماذا تختار{" "}
+              Why Choose{" "}
               <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                منصتنا؟
+                Our Platform?
               </span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              نوفر لك أفضل تجربة تعليمية من خلال مجموعة من المميزات الفريدة
+              We provide you with the best learning experience through unique features
             </p>
           </div>
 
@@ -150,18 +150,18 @@ const Index = () => {
           <Card className="border-2 overflow-hidden">
             <div className="bg-gradient-to-r from-primary via-purple-600 to-accent p-12 text-center">
               <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground mb-4">
-                جاهز للبدء؟
+                Ready to Start?
               </h2>
               <p className="text-primary-foreground/90 text-lg mb-8 max-w-2xl mx-auto">
-                انضم إلينا اليوم واحصل على وصول فوري لجميع الكورسات
+                Join us today and get instant access to all courses
               </p>
               <Button 
                 variant="secondary" 
                 size="lg"
-                onClick={() => navigate("/auth")}
+                onClick={() => navigate("/courses")}
                 className="bg-white hover:bg-white/90 text-primary text-lg"
               >
-                سجل الآن مجاناً
+                Sign Up Now Free
                 <ArrowRight className="h-5 w-5" />
               </Button>
             </div>
